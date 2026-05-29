@@ -15,7 +15,6 @@ This project is an Excel-based Sales Analytics Dashboard developed for analyzing
 * Goal Seek
 * Scenario Manager
 * Sales Trend Analysis
-* Customer Insights
 
 ## Tools Used
 
@@ -31,7 +30,6 @@ This project is an Excel-based Sales Analytics Dashboard developed for analyzing
 * Best Region
 * Top Product
 * Top Customer
-* Monthly Sales Trend
 
 ## Files Included
 
